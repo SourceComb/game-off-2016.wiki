@@ -4,4 +4,13 @@
 
 - Thinking Megaman kind of idea; side-scroller where you _modify_ and _augment_ your weapon.
     - Your weapon being an axe that _hacks_.
-    - Maybe a lumberjack (what with the red shirt and all), with dress upgrades giving armour and such.
+        - Ranged upgrades: head -> grip; handle -> barrel
+    - Space vikings. Because why not.
+        - Setting... viking longboat in space?
+
+- Trivial side-to-side AI.
+
+- Levels built with http://mapeditor.org
+
+- Nice-to-have:
+    - Boss battle
